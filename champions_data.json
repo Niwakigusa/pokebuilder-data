@@ -1,0 +1,4683 @@
+{
+ "version": "2026-12-04.1",
+ "note": "ポケモン構築マネージャー用 チャンピオンズ固有データ",
+ "regulation_order": [
+  "M-A",
+  "M-B",
+  "M-C",
+  "M-D"
+ ],
+ "regulations": [
+  {
+   "id": "M-A",
+   "name": "レギュレーションM-A",
+   "start": "2026-04-08",
+   "end": "2026-06-17",
+   "seasons": [
+    {
+     "name": "シーズンM-1",
+     "start": "2026-04-08",
+     "end": "2026-05-13"
+    },
+    {
+     "name": "シーズンM-2",
+     "start": "2026-05-13",
+     "end": "2026-06-17"
+    }
+   ],
+   "mechanics": {
+    "mega": true,
+    "tera": false,
+    "z": false,
+    "dynamax": false
+   }
+  },
+  {
+   "id": "M-B",
+   "name": "レギュレーションM-B",
+   "start": "2026-06-17",
+   "end": "2026-09-09",
+   "seasons": [
+    {
+     "name": "シーズンM-3",
+     "start": "2026-06-17",
+     "end": "2026-07-08"
+    },
+    {
+     "name": "シーズンM-4",
+     "start": "2026-07-08",
+     "end": "2026-08-05"
+    },
+    {
+     "name": "シーズンM-5",
+     "start": "2026-08-05",
+     "end": "2026-09-09"
+    }
+   ],
+   "mechanics": {
+    "mega": true,
+    "tera": false,
+    "z": false,
+    "dynamax": false
+   }
+  },
+  {
+   "id": "M-C",
+   "name": "レギュレーションM-C",
+   "start": "2026-09-09",
+   "end": "2026-12-02",
+   "seasons": [
+    {
+     "name": "シーズンM-6",
+     "start": "2026-09-09",
+     "end": "2026-10-07"
+    },
+    {
+     "name": "シーズンM-7",
+     "start": "2026-10-07",
+     "end": "2026-11-04"
+    },
+    {
+     "name": "シーズンM-8",
+     "start": "2026-11-04",
+     "end": "2026-12-02"
+    }
+   ],
+   "mechanics": {
+    "mega": true,
+    "tera": false,
+    "z": false,
+    "dynamax": false
+   }
+  },
+  {
+   "id": "M-D",
+   "name": "レギュレーションM-D",
+   "start": "2026-12-02",
+   "end": "2027-03-03",
+   "seasons": [],
+   "mechanics": {
+    "mega": true,
+    "tera": false,
+    "z": false,
+    "dynamax": false
+   }
+  }
+ ],
+ "pokemon": [
+  {
+   "name": "フシギバナ",
+   "species": "フシギバナ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "リザードン",
+   "species": "リザードン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カメックス",
+   "species": "カメックス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "スピアー",
+   "species": "スピアー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ピジョット",
+   "species": "ピジョット",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アーボック",
+   "species": "アーボック",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ピカチュウ",
+   "species": "ピカチュウ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ライチュウ",
+   "species": "ライチュウ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ライチュウ（アローラ）",
+   "species": "ライチュウ",
+   "form": "alola",
+   "since": "M-A"
+  },
+  {
+   "name": "ピクシー",
+   "species": "ピクシー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "キュウコン",
+   "species": "キュウコン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "キュウコン（アローラ）",
+   "species": "キュウコン",
+   "form": "alola",
+   "since": "M-A"
+  },
+  {
+   "name": "プクリン",
+   "species": "プクリン",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ラフレシア",
+   "species": "ラフレシア",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ペルシアン",
+   "species": "ペルシアン",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ペルシアン（アローラ）",
+   "species": "ペルシアン",
+   "form": "alola",
+   "since": "M-C"
+  },
+  {
+   "name": "ウインディ",
+   "species": "ウインディ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ウインディ（ヒスイ）",
+   "species": "ウインディ",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "フーディン",
+   "species": "フーディン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カイリキー",
+   "species": "カイリキー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ウツボット",
+   "species": "ウツボット",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤドラン",
+   "species": "ヤドラン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤドラン（ガラル）",
+   "species": "ヤドラン",
+   "form": "galar",
+   "since": "M-A"
+  },
+  {
+   "name": "カモネギ",
+   "species": "カモネギ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ゲンガー",
+   "species": "ゲンガー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ガルーラ",
+   "species": "ガルーラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "スターミー",
+   "species": "スターミー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バリヤード",
+   "species": "バリヤード",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "カイロス",
+   "species": "カイロス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ケンタロス",
+   "species": "ケンタロス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ケンタロス（パルデア・コンバット）",
+   "species": "ケンタロス",
+   "form": "paldea-combat-breed",
+   "since": "M-A"
+  },
+  {
+   "name": "ケンタロス（パルデア・ブレイズ）",
+   "species": "ケンタロス",
+   "form": "paldea-blaze-breed",
+   "since": "M-A"
+  },
+  {
+   "name": "ケンタロス（パルデア・ウォーター）",
+   "species": "ケンタロス",
+   "form": "paldea-aqua-breed",
+   "since": "M-A"
+  },
+  {
+   "name": "ギャラドス",
+   "species": "ギャラドス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "メタモン",
+   "species": "メタモン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "シャワーズ",
+   "species": "シャワーズ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "サンダース",
+   "species": "サンダース",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブースター",
+   "species": "ブースター",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "プテラ",
+   "species": "プテラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カビゴン",
+   "species": "カビゴン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カイリュー",
+   "species": "カイリュー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "メガニウム",
+   "species": "メガニウム",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バクフーン",
+   "species": "バクフーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バクフーン（ヒスイ）",
+   "species": "バクフーン",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "オーダイル",
+   "species": "オーダイル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アリアドス",
+   "species": "アリアドス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "デンリュウ",
+   "species": "デンリュウ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マリルリ",
+   "species": "マリルリ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ニョロトノ",
+   "species": "ニョロトノ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エーフィ",
+   "species": "エーフィ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブラッキー",
+   "species": "ブラッキー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤドキング",
+   "species": "ヤドキング",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤドキング（ガラル）",
+   "species": "ヤドキング",
+   "form": "galar",
+   "since": "M-A"
+  },
+  {
+   "name": "フォレトス",
+   "species": "フォレトス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ハガネール",
+   "species": "ハガネール",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ハリーセン",
+   "species": "ハリーセン",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ハッサム",
+   "species": "ハッサム",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヘラクロス",
+   "species": "ヘラクロス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エアームド",
+   "species": "エアームド",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヘルガー",
+   "species": "ヘルガー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バンギラス",
+   "species": "バンギラス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジュカイン",
+   "species": "ジュカイン",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "バシャーモ",
+   "species": "バシャーモ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ラグラージ",
+   "species": "ラグラージ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ペリッパー",
+   "species": "ペリッパー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "サーナイト",
+   "species": "サーナイト",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤミラミ",
+   "species": "ヤミラミ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "クチート",
+   "species": "クチート",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ボスゴドラ",
+   "species": "ボスゴドラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "チャーレム",
+   "species": "チャーレム",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ライボルト",
+   "species": "ライボルト",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マルノーム",
+   "species": "マルノーム",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "サメハダー",
+   "species": "サメハダー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バクーダ",
+   "species": "バクーダ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "コータス",
+   "species": "コータス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "チルタリス",
+   "species": "チルタリス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ミロカロス",
+   "species": "ミロカロス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ポワルン",
+   "species": "ポワルン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジュペッタ",
+   "species": "ジュペッタ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "チリーン",
+   "species": "チリーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アブソル",
+   "species": "アブソル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "オニゴーリ",
+   "species": "オニゴーリ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ボーマンダ",
+   "species": "ボーマンダ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "メタグロス",
+   "species": "メタグロス",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ドダイトス",
+   "species": "ドダイトス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゴウカザル",
+   "species": "ゴウカザル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エンペルト",
+   "species": "エンペルト",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ムクホーク",
+   "species": "ムクホーク",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "レントラー",
+   "species": "レントラー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ロズレイド",
+   "species": "ロズレイド",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ラムパルド",
+   "species": "ラムパルド",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "トリデプス",
+   "species": "トリデプス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ミミロップ",
+   "species": "ミミロップ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ミカルゲ",
+   "species": "ミカルゲ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ガブリアス",
+   "species": "ガブリアス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ルカリオ",
+   "species": "ルカリオ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カバルドン",
+   "species": "カバルドン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ドクロッグ",
+   "species": "ドクロッグ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ユキノオー",
+   "species": "ユキノオー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マニューラ",
+   "species": "マニューラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ドサイドン",
+   "species": "ドサイドン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "リーフィア",
+   "species": "リーフィア",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "グレイシア",
+   "species": "グレイシア",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "グライオン",
+   "species": "グライオン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マンムー",
+   "species": "マンムー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エルレイド",
+   "species": "エルレイド",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ユキメノコ",
+   "species": "ユキメノコ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム",
+   "species": "ロトム",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム（ヒート）",
+   "species": "ロトム",
+   "form": "heat",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム（ウォッシュ）",
+   "species": "ロトム",
+   "form": "wash",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム（フロスト）",
+   "species": "ロトム",
+   "form": "frost",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム（スピン）",
+   "species": "ロトム",
+   "form": "fan",
+   "since": "M-A"
+  },
+  {
+   "name": "ロトム（カット）",
+   "species": "ロトム",
+   "form": "mow",
+   "since": "M-A"
+  },
+  {
+   "name": "ジャローダ",
+   "species": "ジャローダ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エンブオー",
+   "species": "エンブオー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ダイケンキ",
+   "species": "ダイケンキ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ダイケンキ（ヒスイ）",
+   "species": "ダイケンキ",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "ミルホッグ",
+   "species": "ミルホッグ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "レパルダス",
+   "species": "レパルダス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤナッキー",
+   "species": "ヤナッキー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バオッキー",
+   "species": "バオッキー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヒヤッキー",
+   "species": "ヒヤッキー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ムシャーナ",
+   "species": "ムシャーナ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ドリュウズ",
+   "species": "ドリュウズ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "タブンネ",
+   "species": "タブンネ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ローブシン",
+   "species": "ローブシン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ペンドラー",
+   "species": "ペンドラー",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "エルフーン",
+   "species": "エルフーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ワルビアル",
+   "species": "ワルビアル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ズルズキン",
+   "species": "ズルズキン",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "デスカーン",
+   "species": "デスカーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ダストダス",
+   "species": "ダストダス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゾロアーク",
+   "species": "ゾロアーク",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゾロアーク（ヒスイ）",
+   "species": "ゾロアーク",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "ランクルス",
+   "species": "ランクルス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バイバニラ",
+   "species": "バイバニラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エモンガ",
+   "species": "エモンガ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "シビルドン",
+   "species": "シビルドン",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "シャンデラ",
+   "species": "シャンデラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ツンベアー",
+   "species": "ツンベアー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マッギョ",
+   "species": "マッギョ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マッギョ（ガラル）",
+   "species": "マッギョ",
+   "form": "galar",
+   "since": "M-A"
+  },
+  {
+   "name": "ゴルーグ",
+   "species": "ゴルーグ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "サザンドラ",
+   "species": "サザンドラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ウルガモス",
+   "species": "ウルガモス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブリガロン",
+   "species": "ブリガロン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マフォクシー",
+   "species": "マフォクシー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゲッコウガ",
+   "species": "ゲッコウガ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ホルード",
+   "species": "ホルード",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ファイアロー",
+   "species": "ファイアロー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ビビヨン",
+   "species": "ビビヨン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カエンジシ",
+   "species": "カエンジシ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "フラエッテ",
+   "species": "フラエッテ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "フラージェス",
+   "species": "フラージェス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゴーゴート",
+   "species": "ゴーゴート",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ゴロンダ",
+   "species": "ゴロンダ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "トリミアン",
+   "species": "トリミアン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ニャオニクス（オス）",
+   "species": "ニャオニクス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ニャオニクス（メス）",
+   "species": "ニャオニクス",
+   "form": "female",
+   "since": "M-A"
+  },
+  {
+   "name": "ギルガルド",
+   "species": "ギルガルド",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "フレフワン",
+   "species": "フレフワン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ペロリーム",
+   "species": "ペロリーム",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カラマネロ",
+   "species": "カラマネロ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ガメノデス",
+   "species": "ガメノデス",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ドラミドロ",
+   "species": "ドラミドロ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ブロスター",
+   "species": "ブロスター",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エレザード",
+   "species": "エレザード",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ガチゴラス",
+   "species": "ガチゴラス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アマルルガ",
+   "species": "アマルルガ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ニンフィア",
+   "species": "ニンフィア",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ルチャブル",
+   "species": "ルチャブル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "デデンネ",
+   "species": "デデンネ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヌメルゴン",
+   "species": "ヌメルゴン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヌメルゴン（ヒスイ）",
+   "species": "ヌメルゴン",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "クレッフィ",
+   "species": "クレッフィ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "オーロット",
+   "species": "オーロット",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "パンプジン（ちゅうだま）",
+   "species": "パンプジン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "パンプジン（こだま）",
+   "species": "パンプジン",
+   "form": "small",
+   "since": "M-A"
+  },
+  {
+   "name": "パンプジン（おおだま）",
+   "species": "パンプジン",
+   "form": "large",
+   "since": "M-A"
+  },
+  {
+   "name": "パンプジン（ギガだま）",
+   "species": "パンプジン",
+   "form": "super",
+   "since": "M-A"
+  },
+  {
+   "name": "クレベース",
+   "species": "クレベース",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "クレベース（ヒスイ）",
+   "species": "クレベース",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "オンバーン",
+   "species": "オンバーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジュナイパー",
+   "species": "ジュナイパー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジュナイパー（ヒスイ）",
+   "species": "ジュナイパー",
+   "form": "hisui",
+   "since": "M-A"
+  },
+  {
+   "name": "ガオガエン",
+   "species": "ガオガエン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アシレーヌ",
+   "species": "アシレーヌ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ドデカバシ",
+   "species": "ドデカバシ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ケケンカニ",
+   "species": "ケケンカニ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ルガルガン（まひる）",
+   "species": "ルガルガン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ルガルガン（まよなか）",
+   "species": "ルガルガン",
+   "form": "midnight",
+   "since": "M-A"
+  },
+  {
+   "name": "ルガルガン（たそがれ）",
+   "species": "ルガルガン",
+   "form": "dusk",
+   "since": "M-A"
+  },
+  {
+   "name": "ドヒドイデ",
+   "species": "ドヒドイデ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バンバドロ",
+   "species": "バンバドロ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "オニシズクモ",
+   "species": "オニシズクモ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "エンニュート",
+   "species": "エンニュート",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アマージョ",
+   "species": "アマージョ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤレユータン",
+   "species": "ヤレユータン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ナゲツケサル",
+   "species": "ナゲツケサル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "グソクムシャ",
+   "species": "グソクムシャ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ミミッキュ",
+   "species": "ミミッキュ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジジーロン",
+   "species": "ジジーロン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ジャラランガ",
+   "species": "ジャラランガ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ゴリランダー",
+   "species": "ゴリランダー",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "エースバーン",
+   "species": "エースバーン",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "インテレオン",
+   "species": "インテレオン",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "アーマーガア",
+   "species": "アーマーガア",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "フォクスライ",
+   "species": "フォクスライ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "アップリュー",
+   "species": "アップリュー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "タルップル",
+   "species": "タルップル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "サダイジャ",
+   "species": "サダイジャ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ストリンダー（ハイ）",
+   "species": "ストリンダー",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ストリンダー（ロー）",
+   "species": "ストリンダー",
+   "form": "low-key",
+   "since": "M-C"
+  },
+  {
+   "name": "オトスパス",
+   "species": "オトスパス",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ポットデス",
+   "species": "ポットデス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブリムオン",
+   "species": "ブリムオン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "オーロンゲ",
+   "species": "オーロンゲ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ニャイキング",
+   "species": "ニャイキング",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "ネギガナイト",
+   "species": "ネギガナイト",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "バリコオル",
+   "species": "バリコオル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "デスバーン",
+   "species": "デスバーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マホイップ",
+   "species": "マホイップ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "タイレーツ",
+   "species": "タイレーツ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "バチンウニ",
+   "species": "バチンウニ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "イエッサン（オス）",
+   "species": "イエッサン",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "イエッサン（メス）",
+   "species": "イエッサン",
+   "form": "female",
+   "since": "M-C"
+  },
+  {
+   "name": "モルペコ",
+   "species": "モルペコ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ドラパルト",
+   "species": "ドラパルト",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "アヤシシ",
+   "species": "アヤシシ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "バサギリ",
+   "species": "バサギリ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "イダイトウ（オス）",
+   "species": "イダイトウ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "イダイトウ（メス）",
+   "species": "イダイトウ",
+   "form": "female",
+   "since": "M-A"
+  },
+  {
+   "name": "オオニューラ",
+   "species": "オオニューラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ハリーマン",
+   "species": "ハリーマン",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "マスカーニャ",
+   "species": "マスカーニャ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ラウドボーン",
+   "species": "ラウドボーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ウェーニバル",
+   "species": "ウェーニバル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "パーモット",
+   "species": "パーモット",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "イッカネズミ",
+   "species": "イッカネズミ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "オリーヴァ",
+   "species": "オリーヴァ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "イキリンコ（グリーン）",
+   "species": "イキリンコ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "イキリンコ（ブルー）",
+   "species": "イキリンコ",
+   "form": "blue-plumage",
+   "since": "M-C"
+  },
+  {
+   "name": "イキリンコ（イエロー）",
+   "species": "イキリンコ",
+   "form": "yellow-plumage",
+   "since": "M-C"
+  },
+  {
+   "name": "イキリンコ（ホワイト）",
+   "species": "イキリンコ",
+   "form": "white-plumage",
+   "since": "M-C"
+  },
+  {
+   "name": "キョジオーン",
+   "species": "キョジオーン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "グレンアルマ",
+   "species": "グレンアルマ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ソウブレイズ",
+   "species": "ソウブレイズ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ハラバリー",
+   "species": "ハラバリー",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "マフィティフ",
+   "species": "マフィティフ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "スコヴィラン",
+   "species": "スコヴィラン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "クエスパトラ",
+   "species": "クエスパトラ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "デカヌチャン",
+   "species": "デカヌチャン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "イルカマン",
+   "species": "イルカマン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ミミズズ",
+   "species": "ミミズズ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "キラフロル",
+   "species": "キラフロル",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ハカドッグ",
+   "species": "ハカドッグ",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "コノヨザル",
+   "species": "コノヨザル",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "リキキリン",
+   "species": "リキキリン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ドドゲザン",
+   "species": "ドドゲザン",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "セグレイブ",
+   "species": "セグレイブ",
+   "form": "",
+   "since": "M-C"
+  },
+  {
+   "name": "サーフゴー",
+   "species": "サーフゴー",
+   "form": "",
+   "since": "M-B"
+  },
+  {
+   "name": "ヤバソチャ",
+   "species": "ヤバソチャ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブリジュラス",
+   "species": "ブリジュラス",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "カミツオロチ",
+   "species": "カミツオロチ",
+   "form": "",
+   "since": "M-A"
+  },
+  {
+   "name": "ブーピッグ",
+   "species": "ブーピッグ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "フライゴン",
+   "species": "フライゴン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ザングース",
+   "species": "ザングース",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ハブネーク",
+   "species": "ハブネーク",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "カクレオン",
+   "species": "カクレオン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジロック",
+   "species": "レジロック",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジアイス",
+   "species": "レジアイス",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジスチル",
+   "species": "レジスチル",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ラティアス",
+   "species": "ラティアス",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ラティオス",
+   "species": "ラティオス",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ポリゴンZ",
+   "species": "ポリゴンZ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ヒードラン",
+   "species": "ヒードラン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジギガス",
+   "species": "レジギガス",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "フリージオ",
+   "species": "フリージオ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "コバルオン",
+   "species": "コバルオン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "テラキオン",
+   "species": "テラキオン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ビリジオン",
+   "species": "ビリジオン",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジエレキ",
+   "species": "レジエレキ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "レジドラゴ",
+   "species": "レジドラゴ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "タギングル",
+   "species": "タギングル",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "カラミンゴ",
+   "species": "カラミンゴ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "ヘイラッシャ",
+   "species": "ヘイラッシャ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "シャリタツ（そった）",
+   "species": "シャリタツ",
+   "form": "",
+   "since": "M-D"
+  },
+  {
+   "name": "シャリタツ（たれた）",
+   "species": "シャリタツ",
+   "form": "droopy",
+   "since": "M-D"
+  },
+  {
+   "name": "シャリタツ（のびた）",
+   "species": "シャリタツ",
+   "form": "stretchy",
+   "since": "M-D"
+  }
+ ],
+ "megas": [
+  {
+   "name": "メガフシギバナ",
+   "base": "フシギバナ",
+   "stone": "フシギバナイト",
+   "types": [
+    "くさ",
+    "どく"
+   ],
+   "ability": "あついしぼう",
+   "stats": [
+    80,
+    100,
+    123,
+    122,
+    120,
+    80
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガリザードンX",
+   "base": "リザードン",
+   "stone": "リザードナイトX",
+   "types": [
+    "ほのお",
+    "ドラゴン"
+   ],
+   "ability": "かたいツメ",
+   "stats": [
+    78,
+    130,
+    111,
+    130,
+    85,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガリザードンY",
+   "base": "リザードン",
+   "stone": "リザードナイトY",
+   "types": [
+    "ほのお",
+    "ひこう"
+   ],
+   "ability": "ひでり",
+   "stats": [
+    78,
+    104,
+    78,
+    159,
+    115,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガカメックス",
+   "base": "カメックス",
+   "stone": "カメックスナイト",
+   "types": [
+    "みず"
+   ],
+   "ability": "メガランチャー",
+   "stats": [
+    79,
+    103,
+    120,
+    135,
+    115,
+    78
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガスピアー",
+   "base": "スピアー",
+   "stone": "スピアナイト",
+   "types": [
+    "むし",
+    "どく"
+   ],
+   "ability": "てきおうりょく",
+   "stats": [
+    65,
+    150,
+    40,
+    15,
+    80,
+    145
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガピジョット",
+   "base": "ピジョット",
+   "stone": "ピジョットナイト",
+   "types": [
+    "ノーマル",
+    "ひこう"
+   ],
+   "ability": "ノーガード",
+   "stats": [
+    83,
+    80,
+    80,
+    135,
+    80,
+    121
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガライチュウX",
+   "base": "ライチュウ",
+   "stone": "ライチュウナイトX",
+   "types": [
+    "でんき"
+   ],
+   "ability": "エレキメイカー",
+   "stats": [
+    60,
+    135,
+    95,
+    90,
+    95,
+    110
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガライチュウY",
+   "base": "ライチュウ",
+   "stone": "ライチュウナイトY",
+   "types": [
+    "でんき"
+   ],
+   "ability": "ノーガード",
+   "stats": [
+    60,
+    100,
+    55,
+    160,
+    80,
+    130
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガピクシー",
+   "base": "ピクシー",
+   "stone": "ピクシナイト",
+   "types": [
+    "フェアリー",
+    "ひこう"
+   ],
+   "ability": "マジックミラー",
+   "stats": [
+    95,
+    80,
+    93,
+    135,
+    110,
+    70
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガフーディン",
+   "base": "フーディン",
+   "stone": "フーディナイト",
+   "types": [
+    "エスパー"
+   ],
+   "ability": "トレース",
+   "stats": [
+    55,
+    50,
+    65,
+    175,
+    105,
+    150
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガウツボット",
+   "base": "ウツボット",
+   "stone": "ウツボットナイト",
+   "types": [
+    "くさ",
+    "どく"
+   ],
+   "ability": "とびだすなかみ",
+   "stats": [
+    80,
+    125,
+    85,
+    135,
+    95,
+    70
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガヤドラン",
+   "base": "ヤドラン",
+   "stone": "ヤドランナイト",
+   "types": [
+    "みず",
+    "エスパー"
+   ],
+   "ability": "シェルアーマー",
+   "stats": [
+    95,
+    75,
+    180,
+    130,
+    80,
+    30
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガゲンガー",
+   "base": "ゲンガー",
+   "stone": "ゲンガナイト",
+   "types": [
+    "ゴースト",
+    "どく"
+   ],
+   "ability": "かげふみ",
+   "stats": [
+    60,
+    65,
+    80,
+    170,
+    95,
+    130
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガガルーラ",
+   "base": "ガルーラ",
+   "stone": "ガルーラナイト",
+   "types": [
+    "ノーマル"
+   ],
+   "ability": "おやこあい",
+   "stats": [
+    105,
+    125,
+    100,
+    60,
+    100,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガスターミー",
+   "base": "スターミー",
+   "stone": "スターミナイト",
+   "types": [
+    "みず",
+    "エスパー"
+   ],
+   "ability": "ちからもち",
+   "stats": [
+    60,
+    100,
+    105,
+    130,
+    105,
+    120
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガカイロス",
+   "base": "カイロス",
+   "stone": "カイロスナイト",
+   "types": [
+    "むし",
+    "ひこう"
+   ],
+   "ability": "スカイスキン",
+   "stats": [
+    65,
+    155,
+    120,
+    65,
+    90,
+    105
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガギャラドス",
+   "base": "ギャラドス",
+   "stone": "ギャラドスナイト",
+   "types": [
+    "みず",
+    "あく"
+   ],
+   "ability": "かたやぶり",
+   "stats": [
+    95,
+    155,
+    109,
+    70,
+    130,
+    81
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガプテラ",
+   "base": "プテラ",
+   "stone": "プテラナイト",
+   "types": [
+    "いわ",
+    "ひこう"
+   ],
+   "ability": "かたいツメ",
+   "stats": [
+    80,
+    135,
+    85,
+    70,
+    95,
+    150
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガカイリュー",
+   "base": "カイリュー",
+   "stone": "カイリュナイト",
+   "types": [
+    "ドラゴン",
+    "ひこう"
+   ],
+   "ability": "マルチスケイル",
+   "stats": [
+    91,
+    124,
+    115,
+    145,
+    125,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガメガニウム",
+   "base": "メガニウム",
+   "stone": "メガニウムナイト",
+   "types": [
+    "くさ",
+    "フェアリー"
+   ],
+   "ability": "メガソーラー",
+   "stats": [
+    80,
+    92,
+    115,
+    143,
+    115,
+    80
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガオーダイル",
+   "base": "オーダイル",
+   "stone": "オーダイルナイト",
+   "types": [
+    "みず",
+    "ドラゴン"
+   ],
+   "ability": "ドラゴンスキン",
+   "stats": [
+    85,
+    160,
+    125,
+    89,
+    93,
+    78
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガデンリュウ",
+   "base": "デンリュウ",
+   "stone": "デンリュウナイト",
+   "types": [
+    "でんき",
+    "ドラゴン"
+   ],
+   "ability": "かたやぶり",
+   "stats": [
+    90,
+    95,
+    105,
+    165,
+    110,
+    45
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガハガネール",
+   "base": "ハガネール",
+   "stone": "ハガネールナイト",
+   "types": [
+    "はがね",
+    "じめん"
+   ],
+   "ability": "すなのちから",
+   "stats": [
+    75,
+    125,
+    230,
+    55,
+    95,
+    30
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガハッサム",
+   "base": "ハッサム",
+   "stone": "ハッサムナイト",
+   "types": [
+    "むし",
+    "はがね"
+   ],
+   "ability": "テクニシャン",
+   "stats": [
+    70,
+    150,
+    140,
+    65,
+    100,
+    75
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガヘラクロス",
+   "base": "ヘラクロス",
+   "stone": "ヘラクロスナイト",
+   "types": [
+    "むし",
+    "かくとう"
+   ],
+   "ability": "スキルリンク",
+   "stats": [
+    80,
+    185,
+    115,
+    40,
+    105,
+    75
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガエアームド",
+   "base": "エアームド",
+   "stone": "エアームドナイト",
+   "types": [
+    "はがね",
+    "ひこう"
+   ],
+   "ability": "すじがねいり",
+   "stats": [
+    65,
+    140,
+    110,
+    40,
+    100,
+    110
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガヘルガー",
+   "base": "ヘルガー",
+   "stone": "ヘルガナイト",
+   "types": [
+    "あく",
+    "ほのお"
+   ],
+   "ability": "サンパワー",
+   "stats": [
+    75,
+    90,
+    90,
+    140,
+    90,
+    115
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガバンギラス",
+   "base": "バンギラス",
+   "stone": "バンギラスナイト",
+   "types": [
+    "いわ",
+    "あく"
+   ],
+   "ability": "すなおこし",
+   "stats": [
+    100,
+    164,
+    150,
+    95,
+    120,
+    71
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガジュカイン",
+   "base": "ジュカイン",
+   "stone": "ジュカインナイト",
+   "types": [
+    "くさ",
+    "ドラゴン"
+   ],
+   "ability": "ひらいしん",
+   "stats": [
+    70,
+    110,
+    75,
+    145,
+    85,
+    145
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガバシャーモ",
+   "base": "バシャーモ",
+   "stone": "バシャーモナイト",
+   "types": [
+    "ほのお",
+    "かくとう"
+   ],
+   "ability": "かそく",
+   "stats": [
+    80,
+    160,
+    80,
+    130,
+    80,
+    100
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガラグラージ",
+   "base": "ラグラージ",
+   "stone": "ラグラージナイト",
+   "types": [
+    "みず",
+    "じめん"
+   ],
+   "ability": "すいすい",
+   "stats": [
+    100,
+    150,
+    110,
+    95,
+    110,
+    70
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガサーナイト",
+   "base": "サーナイト",
+   "stone": "サーナイトナイト",
+   "types": [
+    "エスパー",
+    "フェアリー"
+   ],
+   "ability": "フェアリースキン",
+   "stats": [
+    68,
+    85,
+    65,
+    165,
+    135,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガヤミラミ",
+   "base": "ヤミラミ",
+   "stone": "ヤミラミナイト",
+   "types": [
+    "ゴースト",
+    "あく"
+   ],
+   "ability": "マジックミラー",
+   "stats": [
+    50,
+    85,
+    125,
+    85,
+    115,
+    20
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガクチート",
+   "base": "クチート",
+   "stone": "クチートナイト",
+   "types": [
+    "はがね",
+    "フェアリー"
+   ],
+   "ability": "ちからもち",
+   "stats": [
+    50,
+    105,
+    120,
+    55,
+    95,
+    50
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガボスゴドラ",
+   "base": "ボスゴドラ",
+   "stone": "ボスゴドラナイト",
+   "types": [
+    "はがね"
+   ],
+   "ability": "フィルター",
+   "stats": [
+    70,
+    140,
+    230,
+    60,
+    80,
+    50
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガチャーレム",
+   "base": "チャーレム",
+   "stone": "チャーレムナイト",
+   "types": [
+    "かくとう",
+    "エスパー"
+   ],
+   "ability": "ヨガパワー",
+   "stats": [
+    60,
+    100,
+    85,
+    80,
+    85,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガライボルト",
+   "base": "ライボルト",
+   "stone": "ライボルトナイト",
+   "types": [
+    "でんき"
+   ],
+   "ability": "いかく",
+   "stats": [
+    70,
+    75,
+    80,
+    135,
+    80,
+    135
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガサメハダー",
+   "base": "サメハダー",
+   "stone": "サメハダナイト",
+   "types": [
+    "みず",
+    "あく"
+   ],
+   "ability": "がんじょうあご",
+   "stats": [
+    70,
+    140,
+    70,
+    110,
+    65,
+    105
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガバクーダ",
+   "base": "バクーダ",
+   "stone": "バクーダナイト",
+   "types": [
+    "ほのお",
+    "じめん"
+   ],
+   "ability": "ちからずく",
+   "stats": [
+    70,
+    120,
+    100,
+    145,
+    105,
+    20
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガチルタリス",
+   "base": "チルタリス",
+   "stone": "チルタリスナイト",
+   "types": [
+    "ドラゴン",
+    "フェアリー"
+   ],
+   "ability": "フェアリースキン",
+   "stats": [
+    75,
+    110,
+    110,
+    110,
+    105,
+    80
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガジュペッタ",
+   "base": "ジュペッタ",
+   "stone": "ジュペッタナイト",
+   "types": [
+    "ゴースト"
+   ],
+   "ability": "いたずらごころ",
+   "stats": [
+    64,
+    165,
+    75,
+    93,
+    83,
+    75
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガチリーン",
+   "base": "チリーン",
+   "stone": "チリーンナイト",
+   "types": [
+    "エスパー",
+    "はがね"
+   ],
+   "ability": "ふゆう",
+   "stats": [
+    75,
+    50,
+    110,
+    135,
+    120,
+    65
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガアブソル",
+   "base": "アブソル",
+   "stone": "アブソルナイト",
+   "types": [
+    "あく"
+   ],
+   "ability": "マジックミラー",
+   "stats": [
+    65,
+    150,
+    60,
+    115,
+    60,
+    115
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガアブソルZ",
+   "base": "アブソル",
+   "stone": "アブソルナイトZ",
+   "types": [
+    "あく",
+    "ゴースト"
+   ],
+   "ability": "きれあじ",
+   "stats": [
+    65,
+    154,
+    60,
+    75,
+    60,
+    151
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガオニゴーリ",
+   "base": "オニゴーリ",
+   "stone": "オニゴーリナイト",
+   "types": [
+    "こおり"
+   ],
+   "ability": "フリーズスキン",
+   "stats": [
+    80,
+    120,
+    80,
+    120,
+    80,
+    100
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガボーマンダ",
+   "base": "ボーマンダ",
+   "stone": "ボーマンダナイト",
+   "types": [
+    "ドラゴン",
+    "ひこう"
+   ],
+   "ability": "スカイスキン",
+   "stats": [
+    95,
+    145,
+    130,
+    120,
+    90,
+    120
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガメタグロス",
+   "base": "メタグロス",
+   "stone": "メタグロスナイト",
+   "types": [
+    "はがね",
+    "エスパー"
+   ],
+   "ability": "かたいツメ",
+   "stats": [
+    80,
+    145,
+    150,
+    105,
+    110,
+    110
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガムクホーク",
+   "base": "ムクホーク",
+   "stone": "ムクホークナイト",
+   "types": [
+    "かくとう",
+    "ひこう"
+   ],
+   "ability": "あまのじゃく",
+   "stats": [
+    85,
+    140,
+    100,
+    60,
+    90,
+    110
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガミミロップ",
+   "base": "ミミロップ",
+   "stone": "ミミロップナイト",
+   "types": [
+    "ノーマル",
+    "かくとう"
+   ],
+   "ability": "きもったま",
+   "stats": [
+    65,
+    136,
+    94,
+    54,
+    96,
+    135
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガガブリアス",
+   "base": "ガブリアス",
+   "stone": "ガブリアスナイト",
+   "types": [
+    "ドラゴン",
+    "じめん"
+   ],
+   "ability": "すなのちから",
+   "stats": [
+    108,
+    170,
+    115,
+    120,
+    95,
+    92
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガガブリアスZ",
+   "base": "ガブリアス",
+   "stone": "ガブリアスナイトZ",
+   "types": [
+    "ドラゴン"
+   ],
+   "ability": "ふゆう",
+   "stats": [
+    108,
+    130,
+    85,
+    141,
+    85,
+    151
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガルカリオ",
+   "base": "ルカリオ",
+   "stone": "ルカリオナイト",
+   "types": [
+    "かくとう",
+    "はがね"
+   ],
+   "ability": "てきおうりょく",
+   "stats": [
+    70,
+    145,
+    88,
+    140,
+    70,
+    112
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガルカリオZ",
+   "base": "ルカリオ",
+   "stone": "ルカリオナイトZ",
+   "types": [
+    "かくとう",
+    "はがね"
+   ],
+   "ability": "はどうのぼうご",
+   "stats": [
+    70,
+    100,
+    70,
+    164,
+    70,
+    151
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガユキノオー",
+   "base": "ユキノオー",
+   "stone": "ユキノオナイト",
+   "types": [
+    "くさ",
+    "こおり"
+   ],
+   "ability": "ゆきふらし",
+   "stats": [
+    90,
+    132,
+    105,
+    132,
+    105,
+    30
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガエルレイド",
+   "base": "エルレイド",
+   "stone": "エルレイドナイト",
+   "types": [
+    "エスパー",
+    "かくとう"
+   ],
+   "ability": "せいしんりょく",
+   "stats": [
+    68,
+    165,
+    95,
+    65,
+    115,
+    110
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガユキメノコ",
+   "base": "ユキメノコ",
+   "stone": "ユキメノコナイト",
+   "types": [
+    "こおり",
+    "ゴースト"
+   ],
+   "ability": "ゆきふらし",
+   "stats": [
+    70,
+    80,
+    70,
+    140,
+    100,
+    120
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガエンブオー",
+   "base": "エンブオー",
+   "stone": "エンブオナイト",
+   "types": [
+    "ほのお",
+    "かくとう"
+   ],
+   "ability": "かたやぶり",
+   "stats": [
+    110,
+    148,
+    75,
+    110,
+    110,
+    75
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガドリュウズ",
+   "base": "ドリュウズ",
+   "stone": "ドリュウズナイト",
+   "types": [
+    "じめん",
+    "はがね"
+   ],
+   "ability": "かんつうドリル",
+   "stats": [
+    110,
+    165,
+    100,
+    65,
+    65,
+    103
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガタブンネ",
+   "base": "タブンネ",
+   "stone": "タブンネナイト",
+   "types": [
+    "ノーマル",
+    "フェアリー"
+   ],
+   "ability": "いやしのこころ",
+   "stats": [
+    103,
+    60,
+    126,
+    80,
+    126,
+    50
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガペンドラー",
+   "base": "ペンドラー",
+   "stone": "ペンドラナイト",
+   "types": [
+    "むし",
+    "どく"
+   ],
+   "ability": "シェルアーマー",
+   "stats": [
+    60,
+    140,
+    149,
+    75,
+    99,
+    62
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガシビルドン",
+   "base": "シビルドン",
+   "stone": "シビルドナイト",
+   "types": [
+    "でんき"
+   ],
+   "ability": "うなぎのぼり",
+   "stats": [
+    85,
+    145,
+    80,
+    135,
+    90,
+    80
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガシャンデラ",
+   "base": "シャンデラ",
+   "stone": "シャンデラナイト",
+   "types": [
+    "ゴースト",
+    "ほのお"
+   ],
+   "ability": "すりぬけ",
+   "stats": [
+    60,
+    75,
+    110,
+    175,
+    110,
+    90
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガズルズキン",
+   "base": "ズルズキン",
+   "stone": "ズルズキンナイト",
+   "types": [
+    "あく",
+    "かくとう"
+   ],
+   "ability": "いかく",
+   "stats": [
+    65,
+    130,
+    135,
+    55,
+    135,
+    68
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガゴルーグ",
+   "base": "ゴルーグ",
+   "stone": "ゴルーグナイト",
+   "types": [
+    "じめん",
+    "ゴースト"
+   ],
+   "ability": "ふかしのこぶし",
+   "stats": [
+    89,
+    159,
+    105,
+    70,
+    105,
+    55
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガブリガロン",
+   "base": "ブリガロン",
+   "stone": "ブリガロナイト",
+   "types": [
+    "くさ",
+    "かくとう"
+   ],
+   "ability": "ぼうだん",
+   "stats": [
+    88,
+    137,
+    172,
+    74,
+    115,
+    44
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガマフォクシー",
+   "base": "マフォクシー",
+   "stone": "マフォクシナイト",
+   "types": [
+    "ほのお",
+    "エスパー"
+   ],
+   "ability": "ふゆう",
+   "stats": [
+    75,
+    69,
+    72,
+    159,
+    125,
+    134
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガゲッコウガ",
+   "base": "ゲッコウガ",
+   "stone": "ゲッコウガナイト",
+   "types": [
+    "みず",
+    "あく"
+   ],
+   "ability": "へんげんじざい",
+   "stats": [
+    72,
+    125,
+    77,
+    133,
+    81,
+    142
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガカエンジシ",
+   "base": "カエンジシ",
+   "stone": "カエンジシナイト",
+   "types": [
+    "ほのお",
+    "ノーマル"
+   ],
+   "ability": "ほのおのたてがみ",
+   "stats": [
+    86,
+    88,
+    92,
+    129,
+    86,
+    126
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガフラエッテ",
+   "base": "フラエッテ",
+   "stone": "フラエッテナイト",
+   "types": [
+    "フェアリー"
+   ],
+   "ability": "フェアリーオーラ",
+   "stats": [
+    74,
+    85,
+    87,
+    155,
+    148,
+    102
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガニャオニクス",
+   "base": "ニャオニクス",
+   "stone": "ニャオニクスナイト",
+   "types": [
+    "エスパー"
+   ],
+   "ability": "トレース",
+   "stats": [
+    74,
+    48,
+    76,
+    143,
+    101,
+    124
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガカラマネロ",
+   "base": "カラマネロ",
+   "stone": "カラマネロナイト",
+   "types": [
+    "あく",
+    "エスパー"
+   ],
+   "ability": "あまのじゃく",
+   "stats": [
+    86,
+    102,
+    88,
+    98,
+    120,
+    88
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガガメノデス",
+   "base": "ガメノデス",
+   "stone": "ガメノデスナイト",
+   "types": [
+    "いわ",
+    "かくとう"
+   ],
+   "ability": "かたいツメ",
+   "stats": [
+    72,
+    140,
+    130,
+    64,
+    106,
+    88
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガドラミドロ",
+   "base": "ドラミドロ",
+   "stone": "ドラミドロナイト",
+   "types": [
+    "どく",
+    "ドラゴン"
+   ],
+   "ability": "さいせいりょく",
+   "stats": [
+    65,
+    85,
+    105,
+    132,
+    163,
+    44
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガルチャブル",
+   "base": "ルチャブル",
+   "stone": "ルチャブルナイト",
+   "types": [
+    "かくとう",
+    "ひこう"
+   ],
+   "ability": "ノーガード",
+   "stats": [
+    78,
+    137,
+    100,
+    74,
+    93,
+    118
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガケケンカニ",
+   "base": "ケケンカニ",
+   "stone": "ケケンカニナイト",
+   "types": [
+    "かくとう",
+    "こおり"
+   ],
+   "ability": "てつのこぶし",
+   "stats": [
+    97,
+    157,
+    122,
+    62,
+    107,
+    33
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガジジーロン",
+   "base": "ジジーロン",
+   "stone": "ジジーロナイト",
+   "types": [
+    "ノーマル",
+    "ドラゴン"
+   ],
+   "ability": "ぎゃくじょう",
+   "stats": [
+    78,
+    85,
+    110,
+    160,
+    116,
+    36
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガグソクムシャ",
+   "base": "グソクムシャ",
+   "stone": "グソクムシャナイト",
+   "types": [
+    "むし",
+    "はがね"
+   ],
+   "ability": "かたいツメ",
+   "stats": [
+    75,
+    150,
+    175,
+    70,
+    120,
+    40
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガタイレーツ",
+   "base": "タイレーツ",
+   "stone": "タイレーツナイト",
+   "types": [
+    "かくとう"
+   ],
+   "ability": "まけんき",
+   "stats": [
+    65,
+    135,
+    135,
+    70,
+    65,
+    100
+   ],
+   "since": "M-B"
+  },
+  {
+   "name": "メガキラフロル",
+   "base": "キラフロル",
+   "stone": "キラフロルナイト",
+   "types": [
+    "いわ",
+    "どく"
+   ],
+   "ability": "てきおうりょく",
+   "stats": [
+    83,
+    90,
+    105,
+    150,
+    96,
+    101
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガスコヴィラン",
+   "base": "スコヴィラン",
+   "stone": "スコヴィラナイト",
+   "types": [
+    "くさ",
+    "ほのお"
+   ],
+   "ability": "とびだすハバネロ",
+   "stats": [
+    65,
+    138,
+    85,
+    138,
+    85,
+    75
+   ],
+   "since": "M-A"
+  },
+  {
+   "name": "メガセグレイブ",
+   "base": "セグレイブ",
+   "stone": "セグレイブナイト",
+   "types": [
+    "ドラゴン",
+    "こおり"
+   ],
+   "ability": "ねつこうかん",
+   "stats": [
+    115,
+    175,
+    117,
+    105,
+    101,
+    87
+   ],
+   "since": "M-C"
+  },
+  {
+   "name": "メガラティアス",
+   "base": "ラティアス",
+   "stone": "ラティアスナイト",
+   "types": [
+    "ドラゴン",
+    "エスパー"
+   ],
+   "ability": "ふゆう",
+   "stats": [
+    80,
+    100,
+    120,
+    140,
+    150,
+    110
+   ],
+   "since": "M-D"
+  },
+  {
+   "name": "メガラティオス",
+   "base": "ラティオス",
+   "stone": "ラティオスナイト",
+   "types": [
+    "ドラゴン",
+    "エスパー"
+   ],
+   "ability": "ふゆう",
+   "stats": [
+    80,
+    130,
+    100,
+    160,
+    120,
+    110
+   ],
+   "since": "M-D"
+  },
+  {
+   "name": "メガヒードラン",
+   "base": "ヒードラン",
+   "stone": "ヒードラナイト",
+   "types": [
+    "ほのお",
+    "はがね"
+   ],
+   "ability": "みずがため",
+   "stats": [
+    91,
+    120,
+    106,
+    175,
+    141,
+    67
+   ],
+   "since": "M-D"
+  },
+  {
+   "name": "メガシャリタツ",
+   "base": "シャリタツ",
+   "stone": "シャリタツナイト",
+   "types": [
+    "ドラゴン",
+    "みず"
+   ],
+   "ability": "とくじょう",
+   "stats": [
+    68,
+    65,
+    90,
+    135,
+    125,
+    92
+   ],
+   "since": "M-D"
+  }
+ ],
+ "items": [
+  {
+   "name": "クラボのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "カゴのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "モモンのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "チーゴのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ナナシのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ヒメリのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "オレンのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "キーのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ラムのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "オボンのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "オッカのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "イトケのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ソクノのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "リンドのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ヤチェのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ヨプのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ビアーのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "シュカのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "バコウのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ウタンのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "タンガのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ヨロギのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "カシブのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ハバンのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ナモのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "リリバのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ホズのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ロゼルのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "フィラのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "ウイのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "マゴのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "バンジのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "イアのみ",
+   "since": "M-A"
+  },
+  {
+   "name": "おうじゃのしるし",
+   "since": "M-A"
+  },
+  {
+   "name": "メタルコート",
+   "since": "M-A"
+  },
+  {
+   "name": "きせきのタネ",
+   "since": "M-A"
+  },
+  {
+   "name": "もくたん",
+   "since": "M-A"
+  },
+  {
+   "name": "しんぴのしずく",
+   "since": "M-A"
+  },
+  {
+   "name": "シルクのスカーフ",
+   "since": "M-A"
+  },
+  {
+   "name": "するどいくちばし",
+   "since": "M-A"
+  },
+  {
+   "name": "ぎんのこな",
+   "since": "M-A"
+  },
+  {
+   "name": "じしゃく",
+   "since": "M-A"
+  },
+  {
+   "name": "かたいいし",
+   "since": "M-A"
+  },
+  {
+   "name": "のろいのおふだ",
+   "since": "M-A"
+  },
+  {
+   "name": "りゅうのキバ",
+   "since": "M-A"
+  },
+  {
+   "name": "どくばり",
+   "since": "M-A"
+  },
+  {
+   "name": "やわらかいすな",
+   "since": "M-A"
+  },
+  {
+   "name": "くろいメガネ",
+   "since": "M-A"
+  },
+  {
+   "name": "くろおび",
+   "since": "M-A"
+  },
+  {
+   "name": "とけないこおり",
+   "since": "M-A"
+  },
+  {
+   "name": "まがったスプーン",
+   "since": "M-A"
+  },
+  {
+   "name": "ようせいのハネ",
+   "since": "M-A"
+  },
+  {
+   "name": "きあいのハチマキ",
+   "since": "M-A"
+  },
+  {
+   "name": "せんせいのツメ",
+   "since": "M-A"
+  },
+  {
+   "name": "たべのこし",
+   "since": "M-A"
+  },
+  {
+   "name": "きあいのタスキ",
+   "since": "M-A"
+  },
+  {
+   "name": "かいがらのすず",
+   "since": "M-A"
+  },
+  {
+   "name": "ピントレンズ",
+   "since": "M-A"
+  },
+  {
+   "name": "こだわりスカーフ",
+   "since": "M-A"
+  },
+  {
+   "name": "しろいハーブ",
+   "since": "M-A"
+  },
+  {
+   "name": "メンタルハーブ",
+   "since": "M-A"
+  },
+  {
+   "name": "でんきだま",
+   "since": "M-A"
+  },
+  {
+   "name": "ひかりのこな",
+   "since": "M-A"
+  },
+  {
+   "name": "こだわりハチマキ",
+   "since": "M-D"
+  },
+  {
+   "name": "こだわりメガネ",
+   "since": "M-D"
+  },
+  {
+   "name": "とつげきチョッキ",
+   "since": "M-D"
+  },
+  {
+   "name": "じゃくてんほけん",
+   "since": "M-D"
+  },
+  {
+   "name": "ものまねハーブ",
+   "since": "M-D"
+  },
+  {
+   "name": "かえんだま",
+   "since": "M-D"
+  },
+  {
+   "name": "どくどくだま",
+   "since": "M-D"
+  },
+  {
+   "name": "ビビリだま",
+   "since": "M-D"
+  },
+  {
+   "name": "こうかくレンズ",
+   "since": "M-B"
+  },
+  {
+   "name": "ちからのハチマキ",
+   "since": "M-B"
+  },
+  {
+   "name": "ものしりメガネ",
+   "since": "M-B"
+  },
+  {
+   "name": "たつじんのおび",
+   "since": "M-B"
+  },
+  {
+   "name": "ひかりのねんど",
+   "since": "M-B"
+  },
+  {
+   "name": "いのちのたま",
+   "since": "M-B"
+  },
+  {
+   "name": "フォーカスレンズ",
+   "since": "M-B"
+  },
+  {
+   "name": "メトロノーム",
+   "since": "M-B"
+  },
+  {
+   "name": "くろいてっきゅう",
+   "since": "M-B"
+  },
+  {
+   "name": "つめたいいわ",
+   "since": "M-B"
+  },
+  {
+   "name": "さらさらいわ",
+   "since": "M-B"
+  },
+  {
+   "name": "あついいわ",
+   "since": "M-B"
+  },
+  {
+   "name": "しめったいわ",
+   "since": "M-B"
+  },
+  {
+   "name": "きれいなぬけがら",
+   "since": "M-B"
+  },
+  {
+   "name": "おおきなねっこ",
+   "since": "M-B"
+  },
+  {
+   "name": "ながねぎ",
+   "since": "M-C"
+  },
+  {
+   "name": "ゴツゴツメット",
+   "since": "M-C"
+  },
+  {
+   "name": "ふうせん",
+   "since": "M-C"
+  },
+  {
+   "name": "しめつけバンド",
+   "since": "M-C"
+  },
+  {
+   "name": "レッドカード",
+   "since": "M-C"
+  },
+  {
+   "name": "だっしゅつボタン",
+   "since": "M-C"
+  },
+  {
+   "name": "ノーマルジュエル",
+   "since": "M-C"
+  },
+  {
+   "name": "グランドコート",
+   "since": "M-C"
+  },
+  {
+   "name": "エレキシード",
+   "since": "M-C"
+  },
+  {
+   "name": "サイコシード",
+   "since": "M-C"
+  },
+  {
+   "name": "ミストシード",
+   "since": "M-C"
+  },
+  {
+   "name": "グラスシード",
+   "since": "M-C"
+  },
+  {
+   "name": "フシギバナイト",
+   "since": "M-A",
+   "mega": "メガフシギバナ"
+  },
+  {
+   "name": "リザードナイトX",
+   "since": "M-A",
+   "mega": "メガリザードンX"
+  },
+  {
+   "name": "リザードナイトY",
+   "since": "M-A",
+   "mega": "メガリザードンY"
+  },
+  {
+   "name": "カメックスナイト",
+   "since": "M-A",
+   "mega": "メガカメックス"
+  },
+  {
+   "name": "スピアナイト",
+   "since": "M-A",
+   "mega": "メガスピアー"
+  },
+  {
+   "name": "ピジョットナイト",
+   "since": "M-A",
+   "mega": "メガピジョット"
+  },
+  {
+   "name": "ライチュウナイトX",
+   "since": "M-B",
+   "mega": "メガライチュウX"
+  },
+  {
+   "name": "ライチュウナイトY",
+   "since": "M-B",
+   "mega": "メガライチュウY"
+  },
+  {
+   "name": "ピクシナイト",
+   "since": "M-A",
+   "mega": "メガピクシー"
+  },
+  {
+   "name": "フーディナイト",
+   "since": "M-A",
+   "mega": "メガフーディン"
+  },
+  {
+   "name": "ウツボットナイト",
+   "since": "M-A",
+   "mega": "メガウツボット"
+  },
+  {
+   "name": "ヤドランナイト",
+   "since": "M-A",
+   "mega": "メガヤドラン"
+  },
+  {
+   "name": "ゲンガナイト",
+   "since": "M-A",
+   "mega": "メガゲンガー"
+  },
+  {
+   "name": "ガルーラナイト",
+   "since": "M-A",
+   "mega": "メガガルーラ"
+  },
+  {
+   "name": "スターミナイト",
+   "since": "M-A",
+   "mega": "メガスターミー"
+  },
+  {
+   "name": "カイロスナイト",
+   "since": "M-A",
+   "mega": "メガカイロス"
+  },
+  {
+   "name": "ギャラドスナイト",
+   "since": "M-A",
+   "mega": "メガギャラドス"
+  },
+  {
+   "name": "プテラナイト",
+   "since": "M-A",
+   "mega": "メガプテラ"
+  },
+  {
+   "name": "カイリュナイト",
+   "since": "M-A",
+   "mega": "メガカイリュー"
+  },
+  {
+   "name": "メガニウムナイト",
+   "since": "M-A",
+   "mega": "メガメガニウム"
+  },
+  {
+   "name": "オーダイルナイト",
+   "since": "M-A",
+   "mega": "メガオーダイル"
+  },
+  {
+   "name": "デンリュウナイト",
+   "since": "M-A",
+   "mega": "メガデンリュウ"
+  },
+  {
+   "name": "ハガネールナイト",
+   "since": "M-A",
+   "mega": "メガハガネール"
+  },
+  {
+   "name": "ハッサムナイト",
+   "since": "M-A",
+   "mega": "メガハッサム"
+  },
+  {
+   "name": "ヘラクロスナイト",
+   "since": "M-A",
+   "mega": "メガヘラクロス"
+  },
+  {
+   "name": "エアームドナイト",
+   "since": "M-A",
+   "mega": "メガエアームド"
+  },
+  {
+   "name": "ヘルガナイト",
+   "since": "M-A",
+   "mega": "メガヘルガー"
+  },
+  {
+   "name": "バンギラスナイト",
+   "since": "M-A",
+   "mega": "メガバンギラス"
+  },
+  {
+   "name": "ジュカインナイト",
+   "since": "M-B",
+   "mega": "メガジュカイン"
+  },
+  {
+   "name": "バシャーモナイト",
+   "since": "M-B",
+   "mega": "メガバシャーモ"
+  },
+  {
+   "name": "ラグラージナイト",
+   "since": "M-B",
+   "mega": "メガラグラージ"
+  },
+  {
+   "name": "サーナイトナイト",
+   "since": "M-A",
+   "mega": "メガサーナイト"
+  },
+  {
+   "name": "ヤミラミナイト",
+   "since": "M-A",
+   "mega": "メガヤミラミ"
+  },
+  {
+   "name": "クチートナイト",
+   "since": "M-B",
+   "mega": "メガクチート"
+  },
+  {
+   "name": "ボスゴドラナイト",
+   "since": "M-A",
+   "mega": "メガボスゴドラ"
+  },
+  {
+   "name": "チャーレムナイト",
+   "since": "M-A",
+   "mega": "メガチャーレム"
+  },
+  {
+   "name": "ライボルトナイト",
+   "since": "M-A",
+   "mega": "メガライボルト"
+  },
+  {
+   "name": "サメハダナイト",
+   "since": "M-A",
+   "mega": "メガサメハダー"
+  },
+  {
+   "name": "バクーダナイト",
+   "since": "M-A",
+   "mega": "メガバクーダ"
+  },
+  {
+   "name": "チルタリスナイト",
+   "since": "M-A",
+   "mega": "メガチルタリス"
+  },
+  {
+   "name": "ジュペッタナイト",
+   "since": "M-A",
+   "mega": "メガジュペッタ"
+  },
+  {
+   "name": "チリーンナイト",
+   "since": "M-A",
+   "mega": "メガチリーン"
+  },
+  {
+   "name": "アブソルナイト",
+   "since": "M-A",
+   "mega": "メガアブソル"
+  },
+  {
+   "name": "アブソルナイトZ",
+   "since": "M-C",
+   "mega": "メガアブソルZ"
+  },
+  {
+   "name": "オニゴーリナイト",
+   "since": "M-A",
+   "mega": "メガオニゴーリ"
+  },
+  {
+   "name": "ボーマンダナイト",
+   "since": "M-C",
+   "mega": "メガボーマンダ"
+  },
+  {
+   "name": "メタグロスナイト",
+   "since": "M-B",
+   "mega": "メガメタグロス"
+  },
+  {
+   "name": "ムクホークナイト",
+   "since": "M-B",
+   "mega": "メガムクホーク"
+  },
+  {
+   "name": "ミミロップナイト",
+   "since": "M-A",
+   "mega": "メガミミロップ"
+  },
+  {
+   "name": "ガブリアスナイト",
+   "since": "M-A",
+   "mega": "メガガブリアス"
+  },
+  {
+   "name": "ガブリアスナイトZ",
+   "since": "M-C",
+   "mega": "メガガブリアスZ"
+  },
+  {
+   "name": "ルカリオナイト",
+   "since": "M-A",
+   "mega": "メガルカリオ"
+  },
+  {
+   "name": "ルカリオナイトZ",
+   "since": "M-C",
+   "mega": "メガルカリオZ"
+  },
+  {
+   "name": "ユキノオナイト",
+   "since": "M-A",
+   "mega": "メガユキノオー"
+  },
+  {
+   "name": "エルレイドナイト",
+   "since": "M-A",
+   "mega": "メガエルレイド"
+  },
+  {
+   "name": "ユキメノコナイト",
+   "since": "M-A",
+   "mega": "メガユキメノコ"
+  },
+  {
+   "name": "エンブオナイト",
+   "since": "M-A",
+   "mega": "メガエンブオー"
+  },
+  {
+   "name": "ドリュウズナイト",
+   "since": "M-A",
+   "mega": "メガドリュウズ"
+  },
+  {
+   "name": "タブンネナイト",
+   "since": "M-A",
+   "mega": "メガタブンネ"
+  },
+  {
+   "name": "ペンドラナイト",
+   "since": "M-B",
+   "mega": "メガペンドラー"
+  },
+  {
+   "name": "シビルドナイト",
+   "since": "M-B",
+   "mega": "メガシビルドン"
+  },
+  {
+   "name": "シャンデラナイト",
+   "since": "M-A",
+   "mega": "メガシャンデラ"
+  },
+  {
+   "name": "ズルズキンナイト",
+   "since": "M-B",
+   "mega": "メガズルズキン"
+  },
+  {
+   "name": "ゴルーグナイト",
+   "since": "M-A",
+   "mega": "メガゴルーグ"
+  },
+  {
+   "name": "ブリガロナイト",
+   "since": "M-A",
+   "mega": "メガブリガロン"
+  },
+  {
+   "name": "マフォクシナイト",
+   "since": "M-A",
+   "mega": "メガマフォクシー"
+  },
+  {
+   "name": "ゲッコウガナイト",
+   "since": "M-A",
+   "mega": "メガゲッコウガ"
+  },
+  {
+   "name": "カエンジシナイト",
+   "since": "M-B",
+   "mega": "メガカエンジシ"
+  },
+  {
+   "name": "フラエッテナイト",
+   "since": "M-A",
+   "mega": "メガフラエッテ"
+  },
+  {
+   "name": "ニャオニクスナイト",
+   "since": "M-A",
+   "mega": "メガニャオニクス"
+  },
+  {
+   "name": "カラマネロナイト",
+   "since": "M-B",
+   "mega": "メガカラマネロ"
+  },
+  {
+   "name": "ガメノデスナイト",
+   "since": "M-B",
+   "mega": "メガガメノデス"
+  },
+  {
+   "name": "ドラミドロナイト",
+   "since": "M-B",
+   "mega": "メガドラミドロ"
+  },
+  {
+   "name": "ルチャブルナイト",
+   "since": "M-A",
+   "mega": "メガルチャブル"
+  },
+  {
+   "name": "ケケンカニナイト",
+   "since": "M-A",
+   "mega": "メガケケンカニ"
+  },
+  {
+   "name": "ジジーロナイト",
+   "since": "M-A",
+   "mega": "メガジジーロン"
+  },
+  {
+   "name": "グソクムシャナイト",
+   "since": "M-C",
+   "mega": "メガグソクムシャ"
+  },
+  {
+   "name": "タイレーツナイト",
+   "since": "M-B",
+   "mega": "メガタイレーツ"
+  },
+  {
+   "name": "キラフロルナイト",
+   "since": "M-A",
+   "mega": "メガキラフロル"
+  },
+  {
+   "name": "スコヴィラナイト",
+   "since": "M-A",
+   "mega": "メガスコヴィラン"
+  },
+  {
+   "name": "セグレイブナイト",
+   "since": "M-C",
+   "mega": "メガセグレイブ"
+  },
+  {
+   "name": "ラティアスナイト",
+   "since": "M-D",
+   "mega": "メガラティアス"
+  },
+  {
+   "name": "ラティオスナイト",
+   "since": "M-D",
+   "mega": "メガラティオス"
+  },
+  {
+   "name": "ヒードラナイト",
+   "since": "M-D",
+   "mega": "メガヒードラン"
+  },
+  {
+   "name": "シャリタツナイト",
+   "since": "M-D",
+   "mega": "メガシャリタツ"
+  }
+ ],
+ "move_bans": [
+  {
+   "since": "M-D",
+   "pokemon": "ヘイラッシャ",
+   "moves": [
+    "あくび",
+    "じわれ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "pokemon": "カクレオン",
+   "moves": [
+    "じこさいせい"
+   ]
+  },
+  {
+   "since": "M-D",
+   "pokemon": "シャリタツ（そった）",
+   "moves": [
+    "ねっとう",
+    "れいとうビーム",
+    "クイックターン"
+   ]
+  },
+  {
+   "since": "M-D",
+   "pokemon": "シャリタツ（たれた）",
+   "moves": [
+    "ねっとう",
+    "れいとうビーム",
+    "クイックターン"
+   ]
+  },
+  {
+   "since": "M-D",
+   "pokemon": "シャリタツ（のびた）",
+   "moves": [
+    "ねっとう",
+    "れいとうビーム",
+    "クイックターン"
+   ]
+  },
+  {
+   "since": "M-C",
+   "pokemon": "ブリジュラス",
+   "moves": [
+    "ミラーコート",
+    "メタルバースト"
+   ]
+  },
+  {
+   "since": "M-C",
+   "pokemon": "ニョロトノ",
+   "moves": [
+    "はたく"
+   ]
+  }
+ ],
+ "move_changes": [
+  {
+   "since": "M-C",
+   "move": "ねがいごと",
+   "pp": 8
+  },
+  {
+   "since": "M-C",
+   "move": "ちからをすいとる",
+   "pp": 8
+  },
+  {
+   "since": "M-A",
+   "until": "M-D",
+   "move": "いわなだれ",
+   "accuracy": 90,
+   "chance": 30
+  },
+  {
+   "since": "M-D",
+   "move": "いわなだれ",
+   "accuracy": 95,
+   "chance": 20,
+   "note": "M-Dで調整：命中90→95、ひるみ30％→20％"
+  },
+  {
+   "since": "M-A",
+   "until": "M-D",
+   "move": "いやなおと",
+   "accuracy": 85
+  },
+  {
+   "since": "M-D",
+   "move": "いやなおと",
+   "accuracy": 100,
+   "note": "M-Dで調整：命中85→100"
+  },
+  {
+   "since": "M-A",
+   "until": "M-D",
+   "move": "きんぞくおん",
+   "accuracy": 85
+  },
+  {
+   "since": "M-D",
+   "move": "きんぞくおん",
+   "accuracy": 100,
+   "note": "M-Dで調整：命中85→100"
+  },
+  {
+   "since": "M-A",
+   "until": "M-D",
+   "move": "はがねのつばさ",
+   "accuracy": 90
+  },
+  {
+   "since": "M-D",
+   "move": "はがねのつばさ",
+   "accuracy": 100,
+   "note": "M-Dで調整：命中90→100"
+  },
+  {
+   "since": "M-A",
+   "until": "M-D",
+   "move": "こおりのいぶき",
+   "accuracy": 90
+  },
+  {
+   "since": "M-D",
+   "move": "こおりのいぶき",
+   "accuracy": 100,
+   "note": "M-Dで調整：命中90→100"
+  }
+ ],
+ "learn_changes": [
+  {
+   "since": "M-D",
+   "move": "じこあんじ",
+   "pokemon": [
+    "フーディン",
+    "スターミー",
+    "バリヤード",
+    "クチート",
+    "チルタリス",
+    "ポワルン",
+    "アブソル",
+    "ロズレイド",
+    "マニューラ",
+    "ロトム",
+    "ロトム（カット）",
+    "ロトム（スピン）",
+    "ロトム（フロスト）",
+    "ロトム（ウォッシュ）",
+    "ロトム（ヒート）",
+    "レパルダス",
+    "ムシャーナ",
+    "タブンネ",
+    "デスカーン",
+    "ペロリーム",
+    "ジジーロン",
+    "コノヨザル"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "じゃれつく",
+   "pokemon": [
+    "シャワーズ",
+    "サンダース",
+    "ブースター",
+    "エーフィ",
+    "ブラッキー",
+    "リーフィア",
+    "グレイシア"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "はねやすめ",
+   "pokemon": [
+    "スピアー",
+    "サザンドラ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "なまける",
+   "pokemon": [
+    "エンブオー"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "おいかぜ",
+   "pokemon": [
+    "エモンガ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ワンダールーム",
+   "pokemon": [
+    "ブラッキー"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "トリプルアクセル",
+   "pokemon": [
+    "シャリタツ（そった）",
+    "シャリタツ（たれた）",
+    "シャリタツ（のびた）"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "マジカルフレイム",
+   "pokemon": [
+    "ラティアス",
+    "ラティオス"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "じばく",
+   "pokemon": [
+    "ポリゴンZ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ボルトチェンジ",
+   "pokemon": [
+    "ポリゴンZ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ウッドホーン",
+   "pokemon": [
+    "ビリジオン"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "もろはのずつき",
+   "pokemon": [
+    "テラキオン"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ライジングボルト",
+   "pokemon": [
+    "レジエレキ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "カウンター",
+   "pokemon": [
+    "レジロック"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ミラーコート",
+   "pokemon": [
+    "レジアイス"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "メタルバースト",
+   "pokemon": [
+    "レジスチル"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ボディプレス",
+   "pokemon": [
+    "ブーピッグ"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "ねこだまし",
+   "pokemon": [
+    "ザングース"
+   ]
+  },
+  {
+   "since": "M-D",
+   "move": "パワーウィップ",
+   "pokemon": [
+    "ハブネーク"
+   ]
+  }
+ ],
+ "ability_additions": [
+  {
+   "since": "M-D",
+   "pokemon": "ゲッコウガ",
+   "ability": "きずなへんげ"
+  }
+ ],
+ "ability_changes": [
+  {
+   "since": "M-D",
+   "ability": "どくぼうそう",
+   "desc": "どく状態になると、攻撃が2倍になる。（M-Dで1.5倍から強化）"
+  },
+  {
+   "since": "M-D",
+   "ability": "もらいび",
+   "desc": "ほのおタイプの技を受けると無効にし、自分のほのおタイプの技の威力が1.5倍になる。この状態はメガシンカしても引き継がれる。（M-Dで調整）"
+  },
+  {
+   "since": "M-D",
+   "ability": "すじがねいり",
+   "desc": "相手の技を引き受ける特性や技の影響を受けない。さらに、相手のみがわりを無視して技を使える。（M-Dで調整）"
+  }
+ ],
+ "custom_abilities": {
+  "とくじょう": "登場した時、特攻が1段階上がる。",
+  "メガソーラー": "場の天気に関係なく、はれ状態として技を出せる。",
+  "ドラゴンスキン": "ノーマルタイプの技がドラゴンタイプになり、威力が1.2倍になる。",
+  "とびだすハバネロ": "攻撃を受けると、相手をやけど状態にすることがある。",
+  "ふかしのこぶし": "パンチ技が接触しなくなり、まもる効果を貫通してダメージを与える。",
+  "かんつうドリル": "接触技がまもる効果を貫通してダメージを与える。",
+  "はどうのぼうご": "接触技で受けるダメージを半減する。"
+ },
+ "custom_items": {
+  "フシギバナイト": "フシギバナに持たせると、バトル中にメガフシギバナへメガシンカできる。",
+  "リザードナイトX": "リザードンに持たせると、バトル中にメガリザードンXへメガシンカできる。",
+  "リザードナイトY": "リザードンに持たせると、バトル中にメガリザードンYへメガシンカできる。",
+  "カメックスナイト": "カメックスに持たせると、バトル中にメガカメックスへメガシンカできる。",
+  "スピアナイト": "スピアーに持たせると、バトル中にメガスピアーへメガシンカできる。",
+  "ピジョットナイト": "ピジョットに持たせると、バトル中にメガピジョットへメガシンカできる。",
+  "ライチュウナイトX": "ライチュウに持たせると、バトル中にメガライチュウXへメガシンカできる。",
+  "ライチュウナイトY": "ライチュウに持たせると、バトル中にメガライチュウYへメガシンカできる。",
+  "ピクシナイト": "ピクシーに持たせると、バトル中にメガピクシーへメガシンカできる。",
+  "フーディナイト": "フーディンに持たせると、バトル中にメガフーディンへメガシンカできる。",
+  "ウツボットナイト": "ウツボットに持たせると、バトル中にメガウツボットへメガシンカできる。",
+  "ヤドランナイト": "ヤドランに持たせると、バトル中にメガヤドランへメガシンカできる。",
+  "ゲンガナイト": "ゲンガーに持たせると、バトル中にメガゲンガーへメガシンカできる。",
+  "ガルーラナイト": "ガルーラに持たせると、バトル中にメガガルーラへメガシンカできる。",
+  "スターミナイト": "スターミーに持たせると、バトル中にメガスターミーへメガシンカできる。",
+  "カイロスナイト": "カイロスに持たせると、バトル中にメガカイロスへメガシンカできる。",
+  "ギャラドスナイト": "ギャラドスに持たせると、バトル中にメガギャラドスへメガシンカできる。",
+  "プテラナイト": "プテラに持たせると、バトル中にメガプテラへメガシンカできる。",
+  "カイリュナイト": "カイリューに持たせると、バトル中にメガカイリューへメガシンカできる。",
+  "メガニウムナイト": "メガニウムに持たせると、バトル中にメガメガニウムへメガシンカできる。",
+  "オーダイルナイト": "オーダイルに持たせると、バトル中にメガオーダイルへメガシンカできる。",
+  "デンリュウナイト": "デンリュウに持たせると、バトル中にメガデンリュウへメガシンカできる。",
+  "ハガネールナイト": "ハガネールに持たせると、バトル中にメガハガネールへメガシンカできる。",
+  "ハッサムナイト": "ハッサムに持たせると、バトル中にメガハッサムへメガシンカできる。",
+  "ヘラクロスナイト": "ヘラクロスに持たせると、バトル中にメガヘラクロスへメガシンカできる。",
+  "エアームドナイト": "エアームドに持たせると、バトル中にメガエアームドへメガシンカできる。",
+  "ヘルガナイト": "ヘルガーに持たせると、バトル中にメガヘルガーへメガシンカできる。",
+  "バンギラスナイト": "バンギラスに持たせると、バトル中にメガバンギラスへメガシンカできる。",
+  "ジュカインナイト": "ジュカインに持たせると、バトル中にメガジュカインへメガシンカできる。",
+  "バシャーモナイト": "バシャーモに持たせると、バトル中にメガバシャーモへメガシンカできる。",
+  "ラグラージナイト": "ラグラージに持たせると、バトル中にメガラグラージへメガシンカできる。",
+  "サーナイトナイト": "サーナイトに持たせると、バトル中にメガサーナイトへメガシンカできる。",
+  "ヤミラミナイト": "ヤミラミに持たせると、バトル中にメガヤミラミへメガシンカできる。",
+  "クチートナイト": "クチートに持たせると、バトル中にメガクチートへメガシンカできる。",
+  "ボスゴドラナイト": "ボスゴドラに持たせると、バトル中にメガボスゴドラへメガシンカできる。",
+  "チャーレムナイト": "チャーレムに持たせると、バトル中にメガチャーレムへメガシンカできる。",
+  "ライボルトナイト": "ライボルトに持たせると、バトル中にメガライボルトへメガシンカできる。",
+  "サメハダナイト": "サメハダーに持たせると、バトル中にメガサメハダーへメガシンカできる。",
+  "バクーダナイト": "バクーダに持たせると、バトル中にメガバクーダへメガシンカできる。",
+  "チルタリスナイト": "チルタリスに持たせると、バトル中にメガチルタリスへメガシンカできる。",
+  "ジュペッタナイト": "ジュペッタに持たせると、バトル中にメガジュペッタへメガシンカできる。",
+  "チリーンナイト": "チリーンに持たせると、バトル中にメガチリーンへメガシンカできる。",
+  "アブソルナイト": "アブソルに持たせると、バトル中にメガアブソルへメガシンカできる。",
+  "アブソルナイトZ": "アブソルに持たせると、バトル中にメガアブソルZへメガシンカできる。",
+  "オニゴーリナイト": "オニゴーリに持たせると、バトル中にメガオニゴーリへメガシンカできる。",
+  "ボーマンダナイト": "ボーマンダに持たせると、バトル中にメガボーマンダへメガシンカできる。",
+  "メタグロスナイト": "メタグロスに持たせると、バトル中にメガメタグロスへメガシンカできる。",
+  "ムクホークナイト": "ムクホークに持たせると、バトル中にメガムクホークへメガシンカできる。",
+  "ミミロップナイト": "ミミロップに持たせると、バトル中にメガミミロップへメガシンカできる。",
+  "ガブリアスナイト": "ガブリアスに持たせると、バトル中にメガガブリアスへメガシンカできる。",
+  "ガブリアスナイトZ": "ガブリアスに持たせると、バトル中にメガガブリアスZへメガシンカできる。",
+  "ルカリオナイト": "ルカリオに持たせると、バトル中にメガルカリオへメガシンカできる。",
+  "ルカリオナイトZ": "ルカリオに持たせると、バトル中にメガルカリオZへメガシンカできる。",
+  "ユキノオナイト": "ユキノオーに持たせると、バトル中にメガユキノオーへメガシンカできる。",
+  "エルレイドナイト": "エルレイドに持たせると、バトル中にメガエルレイドへメガシンカできる。",
+  "ユキメノコナイト": "ユキメノコに持たせると、バトル中にメガユキメノコへメガシンカできる。",
+  "エンブオナイト": "エンブオーに持たせると、バトル中にメガエンブオーへメガシンカできる。",
+  "ドリュウズナイト": "ドリュウズに持たせると、バトル中にメガドリュウズへメガシンカできる。",
+  "タブンネナイト": "タブンネに持たせると、バトル中にメガタブンネへメガシンカできる。",
+  "ペンドラナイト": "ペンドラーに持たせると、バトル中にメガペンドラーへメガシンカできる。",
+  "シビルドナイト": "シビルドンに持たせると、バトル中にメガシビルドンへメガシンカできる。",
+  "シャンデラナイト": "シャンデラに持たせると、バトル中にメガシャンデラへメガシンカできる。",
+  "ズルズキンナイト": "ズルズキンに持たせると、バトル中にメガズルズキンへメガシンカできる。",
+  "ゴルーグナイト": "ゴルーグに持たせると、バトル中にメガゴルーグへメガシンカできる。",
+  "ブリガロナイト": "ブリガロンに持たせると、バトル中にメガブリガロンへメガシンカできる。",
+  "マフォクシナイト": "マフォクシーに持たせると、バトル中にメガマフォクシーへメガシンカできる。",
+  "ゲッコウガナイト": "ゲッコウガに持たせると、バトル中にメガゲッコウガへメガシンカできる。",
+  "カエンジシナイト": "カエンジシに持たせると、バトル中にメガカエンジシへメガシンカできる。",
+  "フラエッテナイト": "フラエッテに持たせると、バトル中にメガフラエッテへメガシンカできる。",
+  "ニャオニクスナイト": "ニャオニクスに持たせると、バトル中にメガニャオニクスへメガシンカできる。",
+  "カラマネロナイト": "カラマネロに持たせると、バトル中にメガカラマネロへメガシンカできる。",
+  "ガメノデスナイト": "ガメノデスに持たせると、バトル中にメガガメノデスへメガシンカできる。",
+  "ドラミドロナイト": "ドラミドロに持たせると、バトル中にメガドラミドロへメガシンカできる。",
+  "ルチャブルナイト": "ルチャブルに持たせると、バトル中にメガルチャブルへメガシンカできる。",
+  "ケケンカニナイト": "ケケンカニに持たせると、バトル中にメガケケンカニへメガシンカできる。",
+  "ジジーロナイト": "ジジーロンに持たせると、バトル中にメガジジーロンへメガシンカできる。",
+  "グソクムシャナイト": "グソクムシャに持たせると、バトル中にメガグソクムシャへメガシンカできる。",
+  "タイレーツナイト": "タイレーツに持たせると、バトル中にメガタイレーツへメガシンカできる。",
+  "キラフロルナイト": "キラフロルに持たせると、バトル中にメガキラフロルへメガシンカできる。",
+  "スコヴィラナイト": "スコヴィランに持たせると、バトル中にメガスコヴィランへメガシンカできる。",
+  "セグレイブナイト": "セグレイブに持たせると、バトル中にメガセグレイブへメガシンカできる。",
+  "ラティアスナイト": "ラティアスに持たせると、バトル中にメガラティアスへメガシンカできる。",
+  "ラティオスナイト": "ラティオスに持たせると、バトル中にメガラティオスへメガシンカできる。",
+  "ヒードラナイト": "ヒードランに持たせると、バトル中にメガヒードランへメガシンカできる。",
+  "シャリタツナイト": "シャリタツに持たせると、バトル中にメガシャリタツへメガシンカできる。"
+ }
+}
